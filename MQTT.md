@@ -2,9 +2,9 @@ TS45ToMQTT/CC1/tele/LWT
 >Online / Offline  
 
 TS45ToMQTT/CC1/stat/ctrl
-{
-  "equalize" : false,
-  "disconnect" : false
+>{
+  > "equalize" : false,
+  > "disconnect" : false
 }
 
 TS45ToMQTT/CC1/stat/info  
