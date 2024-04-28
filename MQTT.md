@@ -47,7 +47,7 @@ TS45ToMQTT/CC1/stat/readings
 >payload: {"equalize":1}  
 
 
-## > Available commands;
+## Available commands;
 * equalize (off:0, On:1)
 * disconnect (off:0, On:1)
 * clearAhTotal
