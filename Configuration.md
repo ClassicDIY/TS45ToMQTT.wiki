@@ -28,7 +28,7 @@ Press Setup WIFI and enter your wifi SSID and password
     <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/WifiConfig.PNG>    
 </p>
 
-The flasher tool will launch your default browser with the ClassicMQTT home page.
+The flasher tool will launch your default browser with the TS45ToMQTT home page.
 
 <h2>TS46ToMQTT home page</h2>
 
