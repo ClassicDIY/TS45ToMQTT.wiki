@@ -14,7 +14,7 @@ Welcome to the TS45ToMQTT wiki!
 
 RS232 Interface Module | ESP32 |
 --- | --- |
-VCC | 3.3V |
+VCC | 5.0V |
 RX | GPIO16 (RX2) |
 TX | GPIO17 (TX2)|
 Gnd | Gnd |
